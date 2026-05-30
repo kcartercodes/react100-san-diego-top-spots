@@ -1,1 +1,92 @@
-/* Add your custom css here */
+.app-background {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.app-background::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.app-background > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.top-spot-card {
+  min-height: 320px;
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-spot-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25);
+}
+
+.top-spot-card .card-title {
+  font-weight: 700;
+}
+
+.top-spot-card .btn {
+  border-radius: 8px;
+}
+
+.location-info {
+  opacity: 0;
+  max-height: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.9rem;
+  color: #6c757d;
+  transition: opacity 0.2s ease, max-height 0.2s ease, margin 0.2s ease;
+}
+
+.top-spot-card:hover .location-info {
+  opacity: 1;
+  max-height: 40px;
+  margin-top: 0.75rem;
+}
+
+.distance-badge {
+  height: fit-content;
+  white-space: nowrap;
+}
+
+.location-info {
+  opacity: 0;
+  max-height: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.9rem;
+  color: #6c757d;
+  transition: opacity 0.2s ease, max-height 0.2s ease, margin 0.2s ease;
+}
+
+.top-spot-card:hover .location-info {
+  opacity: 1;
+  max-height: 40px;
+  margin-top: 0.75rem;
+}
+
+.top-spot-card .btn {
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  margin-top: 1rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.top-spot-card .btn:hover {
+  background-color: #0b5ed7;
+  color: white;
+}
